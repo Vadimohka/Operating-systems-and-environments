@@ -1,0 +1,8 @@
+# Local Visual Studio state and generated build output
+**/.vs/
+**/bin/
+**/obj/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/CMakeFiles/
+**/cmake-build-*/
